@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReusaQ – Recicla Cusco</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #e8f5e9, #ffffff);
+      color: #333;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1581579185169-3c1b6f3b1b7c') no-repeat center center/cover;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px #000;
+    }
+    header p {
+      font-size: 1.2em;
+      text-shadow: 1px 1px 3px #000;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #2e7d32;
+      margin-top: 40px;
+      font-size: 1.8em;
+      text-align: center;
+    }
+    .info-box {
+      background-color: #ffffff;
+      border-left: 6px solid #66bb6a;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .info-box:hover {
+      transform: scale(1.02);
+    }
+    .btn {
+      display: inline-block;
+      background-color: #2e7d32;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background-color: #1b5e20;
+    }
+    .card-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      width: 300px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .card .icon {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #2e7d32;
+    }
+    .card h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+      font-size: 1.2em;
+    }
+    .card p, .card ul {
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+    .card ul {
+      padding-left: 20px;
+    }
+    .card ul li::before {
+      content: "🌱 ";
+    }
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ReusaQ – Recicla Cusco</h1>
+  <p>Innovación social para reducir plásticos de un solo uso en nuestra ciudad</p>
+</header>
+
+<section>
+  <h2>¿Cómo funciona?</h2>
+  <div class="info-box" style="text-align:center;">
+    <p>ReusaQ conecta a ciudadanos con compradores responsables de plásticos. Los compradores publican sus precios por tipo de plástico, y los usuarios pueden elegir a quién vender. El comprador recoge los materiales en el domicilio y paga el precio acordado. Así, promovemos reciclaje justo, directo y transparente.</p>
+    <a href="#registro" class="btn">Comienza ahora</a>
+  </div>
+</section>
+
+<section id="impacto" style="background-color: #f0fdf4;">
+  <h2>¿Por qué ReusaQ es importante?</h2>
+  <div class="card-grid">
+
+    <div class="card">
+      <div class="icon">👩‍🌾</div>
+      <h3>Historia real: Juana en San Jerónimo</h3>
+      <p>Juana vende jugos frente a un colegio en Cusco. Usa decenas de vasos y cañitas plásticas cada día. Al final, sus bolsas terminan en el río Huatanay. No lo hace por maldad, sino por falta de opciones. Como ella, miles de personas enfrentan el mismo dilema. ReusaQ nace para cambiar esa historia.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">♻️</div>
+      <h3>Contaminación en Cusco</h3>
+      <p>En Cusco se generan más de <strong>400 toneladas diarias</strong> de residuos sólidos, y cerca del <strong>10%</strong> son plásticos de un solo uso. Muchos terminan en ríos, suelos y lagunas del Valle Sagrado. Este problema ya no es invisible: está en el agua que bebemos y el aire que respiramos.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧺</div>
+      <h3>Solución sostenible</h3>
+      <p>Ofrecemos productos reutilizables hechos por artesanos locales: vasos de bambú andino, bolsas de tela reciclada y envases compostables. Además, capacitamos a familias y negocios sobre gestión de residuos y economía circular.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌎</div>
+      <h3>Impacto triple</h3>
+      <ul>
+        <li><strong>Ambiental:</strong> Menos plásticos en ríos y calles.</li>
+        <li><strong>Social:</strong> Empleo justo para artesanos y familias cusqueñas.</li>
+        <li><strong>Cultural:</strong> Rescate de saberes y materiales tradicionales sostenibles.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Contribución a los ODS</h3>
+      <ul>
+        <li>ODS 12: Producción y consumo responsables</li>
+        <li>ODS 13: Acción por el clima</li>
+        <li>ODS 15: Vida de ecosistemas terrestres</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Reflexión final</h2>
+  <div class="info-box">
+    <p>Somos jóvenes cusqueños comprometidos con un sueño común: devolverle al Cusco su equilibrio natural. No solo resolvemos un problema, sembramos una oportunidad. Cada sorbo, cada compra y cada decisión diaria puede construir un futuro más limpio y justo para todos.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 ReusaQ – Plataforma de economía circular y acción comunitaria</p>
+</footer>
+
+</body>
+</html>
